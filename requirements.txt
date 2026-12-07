@@ -1,0 +1,12 @@
+customtkinter
+sqlalchemy
+psycopg2-binary
+opencv-python
+pyzbar
+pillow
+bcrypt
+python-dotenv
+qrcode
+holidays
+reportlab
+openpyxl

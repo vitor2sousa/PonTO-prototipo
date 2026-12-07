@@ -1,0 +1,58 @@
+Byte-compiled / optimized / DLL files
+
+pycache/
+*.py[cod]
+*$py.class
+
+C extensions
+
+*.so
+
+Virtual environments / Conda / Poetry / Pyenv
+
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+ENV/
+env/
+.python-version
+*.egg-info/
+.installed.cfg
+*.egg
+dist/
+build/
+
+Logs e bancos locais temporários
+
+*.log
+*.sqlite
+*.sqlite3
+*.db
+
+Arquivos gerados / exportados (PDF, planilhas modelo, QR codes / crachás)
+
+*.pdf
+.xlsx
+.csv
+cracha_.png
+qr_.png
+
+IDE / Editors / OS
+
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+Cache de testes / linters / type checkers
+
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
